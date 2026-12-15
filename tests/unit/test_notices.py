@@ -101,4 +101,4 @@ def test_dependencies_are_registry_only():
 def test_licence_file_exists():
     text = (ROOT / "LICENSE").read_text(encoding="utf-8")
     assert "MIT License" in text
-    assert "README.md" in text
+    assert "Permission is hereby granted, free of charge" in text
