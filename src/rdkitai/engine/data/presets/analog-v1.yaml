@@ -1,0 +1,29 @@
+# analog-v1 — clean, then find analogues of a query by ECFP4 similarity.
+# `query` (SMILES) is required and is never sent to a provider.
+name: analog-v1
+version: 1
+row_preserving: true
+inputs:
+  query:
+    required: true
+  threshold:
+    default: 0.7
+steps:
+  - preset: clean-v1
+  - op: compute_fingerprint
+    params:
+      preset: ECFP4-2048
+  - op: similarity_search
+    params:
+      query: "$query"
+      column: Similarity
+      preset: ECFP4-2048
+  - op: filter_similarity
+    params:
+      query: "$query"
+      threshold: "$threshold"
+      preset: ECFP4-2048
+  - op: sort
+    params:
+      columns: [Similarity]
+      ascending: false

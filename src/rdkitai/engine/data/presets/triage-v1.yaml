@@ -1,0 +1,25 @@
+# triage-v1 — clean, then compute the core descriptors and apply the
+# routine medchem filters.
+name: triage-v1
+version: 1
+row_preserving: true
+inputs: {}
+steps:
+  - preset: clean-v1
+  - op: compute_mw
+  - op: compute_logp
+  - op: compute_tpsa
+  - op: compute_hbd
+  - op: compute_hba
+  - op: compute_rotatablebonds
+  - op: compute_qed
+  - op: compute_fsp3
+  - op: compute_ringcount
+  - op: compute_formula
+  - op: compute_murckoscaffold
+  - op: compute_logd
+    params:
+      pH: [7.4]
+  - op: filter_lipinski
+  - op: filter_veber
+  - op: filter_pains

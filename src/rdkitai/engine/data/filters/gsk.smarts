@@ -1,0 +1,11 @@
+# GSK 4/400 HTS filter — representative reactive-group subset.
+[#6]=[#6][#6]=O
+[#6]=[#6][#7]
+[#6]=[#6][#16]
+[#7]=[#6]
+N=C=O
+N=C=S
+S(=O)(=O)[Cl,Br,I]
+[#6](=O)[Cl,Br,I]
+[#6](=O)[#8][#6](=O)
+[#6](=O)[#8][#6](=O)[#8][#6](=O)

@@ -1,0 +1,1551 @@
+{
+  "descriptors": [
+    {
+      "AromaticRings": 0.0,
+      "Formula": "C2H6O",
+      "Fsp3": 1.0,
+      "HBA": 1.0,
+      "HBD": 1.0,
+      "HeavyAtoms": 3.0,
+      "LogP": -0.0014,
+      "MW": 46.069,
+      "MurckoScaffold": "",
+      "QED": 0.406808,
+      "RingCount": 0.0,
+      "RotatableBonds": 0.0,
+      "TPSA": 20.23,
+      "input": "CCO"
+    },
+    {
+      "AromaticRings": 0.0,
+      "Formula": "C2H4O2",
+      "Fsp3": 0.5,
+      "HBA": 1.0,
+      "HBD": 1.0,
+      "HeavyAtoms": 4.0,
+      "LogP": 0.0909,
+      "MW": 60.052,
+      "MurckoScaffold": "",
+      "QED": 0.429883,
+      "RingCount": 0.0,
+      "RotatableBonds": 0.0,
+      "TPSA": 37.3,
+      "input": "CC(=O)O"
+    },
+    {
+      "AromaticRings": 1.0,
+      "Formula": "C5H5N",
+      "Fsp3": 0.0,
+      "HBA": 1.0,
+      "HBD": 0.0,
+      "HeavyAtoms": 6.0,
+      "LogP": 1.0816,
+      "MW": 79.102,
+      "MurckoScaffold": "c1ccncc1",
+      "QED": 0.453148,
+      "RingCount": 1.0,
+      "RotatableBonds": 0.0,
+      "TPSA": 12.89,
+      "input": "c1ccncc1"
+    },
+    {
+      "AromaticRings": 1.0,
+      "Formula": "C13H18O2",
+      "Fsp3": 0.461538,
+      "HBA": 1.0,
+      "HBD": 1.0,
+      "HeavyAtoms": 15.0,
+      "LogP": 3.0732,
+      "MW": 206.285,
+      "MurckoScaffold": "c1ccccc1",
+      "QED": 0.8216,
+      "RingCount": 1.0,
+      "RotatableBonds": 4.0,
+      "TPSA": 37.3,
+      "input": "CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O"
+    },
+    {
+      "AromaticRings": 2.0,
+      "Formula": "C8H10N4O2",
+      "Fsp3": 0.375,
+      "HBA": 3.0,
+      "HBD": 0.0,
+      "HeavyAtoms": 14.0,
+      "LogP": -1.0293,
+      "MW": 194.194,
+      "MurckoScaffold": "O=c1[nH]c(=O)c2[nH]cnc2[nH]1",
+      "QED": 0.538463,
+      "RingCount": 2.0,
+      "RotatableBonds": 0.0,
+      "TPSA": 61.82,
+      "input": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C"
+    },
+    {
+      "AromaticRings": 2.0,
+      "Formula": "C8H7N",
+      "Fsp3": 0.0,
+      "HBA": 0.0,
+      "HBD": 1.0,
+      "HeavyAtoms": 9.0,
+      "LogP": 2.1679,
+      "MW": 117.151,
+      "MurckoScaffold": "c1ccc2[nH]ccc2c1",
+      "QED": 0.543916,
+      "RingCount": 2.0,
+      "RotatableBonds": 0.0,
+      "TPSA": 15.79,
+      "input": "c1ccc2[nH]ccc2c1"
+    },
+    {
+      "AromaticRings": 1.0,
+      "Formula": "C7H6O3",
+      "Fsp3": 0.0,
+      "HBA": 2.0,
+      "HBD": 2.0,
+      "HeavyAtoms": 10.0,
+      "LogP": 1.0904,
+      "MW": 138.122,
+      "MurckoScaffold": "c1ccccc1",
+      "QED": 0.610259,
+      "RingCount": 1.0,
+      "RotatableBonds": 1.0,
+      "TPSA": 57.53,
+      "input": "OC(=O)c1ccccc1O"
+    },
+    {
+      "AromaticRings": 1.0,
+      "Formula": "C8H9NO2",
+      "Fsp3": 0.125,
+      "HBA": 2.0,
+      "HBD": 2.0,
+      "HeavyAtoms": 11.0,
+      "LogP": 1.3506,
+      "MW": 151.165,
+      "MurckoScaffold": "c1ccccc1",
+      "QED": 0.595026,
+      "RingCount": 1.0,
+      "RotatableBonds": 1.0,
+      "TPSA": 49.33,
+      "input": "CC(=O)Nc1ccc(O)cc1"
+    },
+    {
+      "AromaticRings": 1.0,
+      "Formula": "C9H11NO2",
+      "Fsp3": 0.222222,
+      "HBA": 2.0,
+      "HBD": 2.0,
+      "HeavyAtoms": 12.0,
+      "LogP": 0.641,
+      "MW": 165.192,
+      "MurckoScaffold": "c1ccccc1",
+      "QED": 0.690463,
+      "RingCount": 1.0,
+      "RotatableBonds": 3.0,
+      "TPSA": 63.32,
+      "input": "N[C@@H](Cc1ccccc1)C(=O)O"
+    },
+    {
+      "AromaticRings": 0.0,
+      "Formula": "C5H14NO+",
+      "Fsp3": 1.0,
+      "HBA": 1.0,
+      "HBD": 1.0,
+      "HeavyAtoms": 7.0,
+      "LogP": -0.3151,
+      "MW": 104.173,
+      "MurckoScaffold": "",
+      "QED": 0.476184,
+      "RingCount": 0.0,
+      "RotatableBonds": 2.0,
+      "TPSA": 20.23,
+      "input": "C[N+](C)(C)CCO"
+    },
+    {
+      "AromaticRings": 1.0,
+      "Formula": "C6H5NaO",
+      "Fsp3": 0.0,
+      "HBA": 1.0,
+      "HBD": 0.0,
+      "HeavyAtoms": 8.0,
+      "LogP": -2.2358,
+      "MW": 116.095,
+      "MurckoScaffold": "c1ccccc1",
+      "QED": 0.35153,
+      "RingCount": 1.0,
+      "RotatableBonds": 0.0,
+      "TPSA": 23.06,
+      "input": "[Na+].[O-]c1ccccc1"
+    },
+    {
+      "AromaticRings": 1.0,
+      "Formula": "C12H21NO3S",
+      "Fsp3": 0.5,
+      "HBA": 3.0,
+      "HBD": 0.0,
+      "HeavyAtoms": 17.0,
+      "LogP": 1.61162,
+      "MW": 259.371,
+      "MurckoScaffold": "c1ccccc1",
+      "QED": 0.598693,
+      "RingCount": 1.0,
+      "RotatableBonds": 2.0,
+      "TPSA": 57.2,
+      "input": "CC[N+](C)(C)C.Cc1ccc(cc1)S(=O)(=O)[O-]"
+    },
+    {
+      "AromaticRings": 1.0,
+      "Formula": "C6H7NO2S",
+      "Fsp3": 0.0,
+      "HBA": 2.0,
+      "HBD": 1.0,
+      "HeavyAtoms": 10.0,
+      "LogP": 0.334,
+      "MW": 157.194,
+      "MurckoScaffold": "c1ccccc1",
+      "QED": 0.638364,
+      "RingCount": 1.0,
+      "RotatableBonds": 1.0,
+      "TPSA": 60.16,
+      "input": "O=S(=O)(N)c1ccccc1"
+    },
+    {
+      "AromaticRings": 2.0,
+      "Formula": "C12H10",
+      "Fsp3": 0.0,
+      "HBA": 0.0,
+      "HBD": 0.0,
+      "HeavyAtoms": 12.0,
+      "LogP": 3.3536,
+      "MW": 154.212,
+      "MurckoScaffold": "c1ccc(-c2ccccc2)cc1",
+      "QED": 0.590502,
+      "RingCount": 2.0,
+      "RotatableBonds": 1.0,
+      "TPSA": 0.0,
+      "input": "c1ccc(cc1)-c1ccccc1"
+    },
+    {
+      "AromaticRings": 0.0,
+      "Formula": "C6H12",
+      "Fsp3": 1.0,
+      "HBA": 0.0,
+      "HBD": 0.0,
+      "HeavyAtoms": 6.0,
+      "LogP": 2.3406,
+      "MW": 84.162,
+      "MurckoScaffold": "C1CCCCC1",
+      "QED": 0.422316,
+      "RingCount": 1.0,
+      "RotatableBonds": 0.0,
+      "TPSA": 0.0,
+      "input": "C1CCCCC1"
+    },
+    {
+      "AromaticRings": 1.0,
+      "Formula": "C8H5F3O2",
+      "Fsp3": 0.125,
+      "HBA": 1.0,
+      "HBD": 1.0,
+      "HeavyAtoms": 13.0,
+      "LogP": 2.4036,
+      "MW": 190.12,
+      "MurckoScaffold": "c1ccccc1",
+      "QED": 0.737706,
+      "RingCount": 1.0,
+      "RotatableBonds": 1.0,
+      "TPSA": 37.3,
+      "input": "FC(F)(F)c1ccc(cc1)C(=O)O"
+    },
+    {
+      "AromaticRings": 0.0,
+      "Formula": "C2H4O2",
+      "Fsp3": 0.5,
+      "HBA": 1.0,
+      "HBD": 1.0,
+      "HeavyAtoms": 4.0,
+      "LogP": 0.0909,
+      "MW": 61.044355,
+      "MurckoScaffold": "",
+      "QED": 0.402882,
+      "RingCount": 0.0,
+      "RotatableBonds": 0.0,
+      "TPSA": 37.3,
+      "input": "[13CH3]C(=O)O"
+    },
+    {
+      "AromaticRings": 0.0,
+      "Formula": "C4H6O2",
+      "Fsp3": 0.25,
+      "HBA": 1.0,
+      "HBD": 1.0,
+      "HeavyAtoms": 6.0,
+      "LogP": 0.6471,
+      "MW": 86.09,
+      "MurckoScaffold": "",
+      "QED": 0.475451,
+      "RingCount": 0.0,
+      "RotatableBonds": 1.0,
+      "TPSA": 37.3,
+      "input": "C/C=C/C(=O)O"
+    },
+    {
+      "AromaticRings": 2.0,
+      "Formula": "C10H8",
+      "Fsp3": 0.0,
+      "HBA": 0.0,
+      "HBD": 0.0,
+      "HeavyAtoms": 10.0,
+      "LogP": 2.8398,
+      "MW": 128.174,
+      "MurckoScaffold": "c1ccc2ccccc2c1",
+      "QED": 0.511431,
+      "RingCount": 2.0,
+      "RotatableBonds": 0.0,
+      "TPSA": 0.0,
+      "input": "c1ccc2c(c1)cccc2"
+    },
+    {
+      "AromaticRings": 0.0,
+      "Formula": "CNa2O3",
+      "Fsp3": 0.0,
+      "HBA": 3.0,
+      "HBD": 0.0,
+      "HeavyAtoms": 6.0,
+      "LogP": -8.439,
+      "MW": 105.988,
+      "MurckoScaffold": "",
+      "QED": 0.287923,
+      "RingCount": 0.0,
+      "RotatableBonds": 0.0,
+      "TPSA": 63.19,
+      "input": "O=C([O-])[O-].[Na+].[Na+]"
+    }
+  ],
+  "fingerprints": {
+    "ECFP4-2048": {
+      "molecules": [
+        {
+          "bits_sha256": "fd8703b1dedda23f5303b7b4c6e9cbcbfcb59dd1ad65e3c6d61f3b6419a5210f",
+          "counts": false,
+          "input": "CCO",
+          "n_on_bits": 6
+        },
+        {
+          "bits_sha256": "5bf32d36265f6ea95f20c719b29583351b5a1eafd01a6a426665f3cc40624a9c",
+          "counts": false,
+          "input": "CC(=O)O",
+          "n_on_bits": 7
+        },
+        {
+          "bits_sha256": "a52007875ecd1041c36ad1487590ea3192175dc201a06b2b09796073963f6f5d",
+          "counts": false,
+          "input": "c1ccncc1",
+          "n_on_bits": 9
+        },
+        {
+          "bits_sha256": "c8dc94fa2cc0a828ab8a03e9d61bc6f871927c733b3f57cf9c9d97dfe9211e63",
+          "counts": false,
+          "input": "CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O",
+          "n_on_bits": 25
+        },
+        {
+          "bits_sha256": "f6b4c0dd2dafe990346ec1ef9ae09e216c9b422cdb85f605b929f1b5a1b5f29f",
+          "counts": false,
+          "input": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+          "n_on_bits": 25
+        },
+        {
+          "bits_sha256": "2abf4ff50683db9b19b7bb2b97ebe6b1a5de62204cd8ccdf56fe2b3bd95fc514",
+          "counts": false,
+          "input": "c1ccc2[nH]ccc2c1",
+          "n_on_bits": 17
+        },
+        {
+          "bits_sha256": "88206a2d11e804ad0bed3b5192db7ef7a5b9193b5de4dcf8fdc96692430396e2",
+          "counts": false,
+          "input": "OC(=O)c1ccccc1O",
+          "n_on_bits": 18
+        },
+        {
+          "bits_sha256": "e1d1d279da2735862a1a6024efd8892b09d69ffd68c7330e91f142f1ac2cd4f7",
+          "counts": false,
+          "input": "CC(=O)Nc1ccc(O)cc1",
+          "n_on_bits": 20
+        },
+        {
+          "bits_sha256": "ca3b918f84e38bebb020a06f296369890f8ed2a7e578716b779289f32169c9e3",
+          "counts": false,
+          "input": "N[C@@H](Cc1ccccc1)C(=O)O",
+          "n_on_bits": 22
+        },
+        {
+          "bits_sha256": "069486b1cf5970b8bc62fa05bd8ee388f3f11f08d6f38b2764072716e135d00c",
+          "counts": false,
+          "input": "C[N+](C)(C)CCO",
+          "n_on_bits": 12
+        },
+        {
+          "bits_sha256": "8295f2e7a792916d6b91545ba6fcc4a8712f325acb1472a71a17af7eb60698c0",
+          "counts": false,
+          "input": "[Na+].[O-]c1ccccc1",
+          "n_on_bits": 12
+        },
+        {
+          "bits_sha256": "e35a2c16505345a85ec1e89a6a50e2873bc64041261b89ba3d113bf5ef94f65a",
+          "counts": false,
+          "input": "CC[N+](C)(C)C.Cc1ccc(cc1)S(=O)(=O)[O-]",
+          "n_on_bits": 23
+        },
+        {
+          "bits_sha256": "a8876f2eff9c3419d41bfe7d0f6b8d3497393153ea89cbd5b8ffd8272106e5d1",
+          "counts": false,
+          "input": "O=S(=O)(N)c1ccccc1",
+          "n_on_bits": 16
+        },
+        {
+          "bits_sha256": "8e7ccb8e0dc6966d0072670412ecf5d547e89337861b26195bc45bed3e6e2c27",
+          "counts": false,
+          "input": "c1ccc(cc1)-c1ccccc1",
+          "n_on_bits": 9
+        },
+        {
+          "bits_sha256": "a3618933d7a459c8abf3cdb772f2a50102636d913d76550a4ff0ce2220626eb9",
+          "counts": false,
+          "input": "C1CCCCC1",
+          "n_on_bits": 3
+        },
+        {
+          "bits_sha256": "dc148cc7fb7f2c8913ea2f7d297607ffb2d99f9c24fc75342bf8afb533b17970",
+          "counts": false,
+          "input": "FC(F)(F)c1ccc(cc1)C(=O)O",
+          "n_on_bits": 20
+        },
+        {
+          "bits_sha256": "5bf32d36265f6ea95f20c719b29583351b5a1eafd01a6a426665f3cc40624a9c",
+          "counts": false,
+          "input": "[13CH3]C(=O)O",
+          "n_on_bits": 7
+        },
+        {
+          "bits_sha256": "2ddd0618ec5c4d4c7e63c1f69d63503e37233132d0f87724a40fcb760bfcb77c",
+          "counts": false,
+          "input": "C/C=C/C(=O)O",
+          "n_on_bits": 13
+        },
+        {
+          "bits_sha256": "ab3d649c6135037d538ec875a5767d59b6ac7c6ac8d897037d8382d0cb8e7196",
+          "counts": false,
+          "input": "c1ccc2c(c1)cccc2",
+          "n_on_bits": 8
+        },
+        {
+          "bits_sha256": "e96dafbb455b8339607e3c1c92ea6e2804cfeb18e0b05a2fb0178888fbafda0c",
+          "counts": false,
+          "input": "O=C([O-])[O-].[Na+].[Na+]",
+          "n_on_bits": 7
+        }
+      ],
+      "spec_hash": "af10583188910c9a8136f0265cf63994bd3d3f1a94e3659316394fb61b287116"
+    },
+    "ECFP6-2048": {
+      "molecules": [
+        {
+          "bits_sha256": "fd8703b1dedda23f5303b7b4c6e9cbcbfcb59dd1ad65e3c6d61f3b6419a5210f",
+          "counts": false,
+          "input": "CCO",
+          "n_on_bits": 6
+        },
+        {
+          "bits_sha256": "5bf32d36265f6ea95f20c719b29583351b5a1eafd01a6a426665f3cc40624a9c",
+          "counts": false,
+          "input": "CC(=O)O",
+          "n_on_bits": 7
+        },
+        {
+          "bits_sha256": "d7579e256d66b601489d096d56cea5e249e3a1ec88c00cbe069aaf4c450c768b",
+          "counts": false,
+          "input": "c1ccncc1",
+          "n_on_bits": 10
+        },
+        {
+          "bits_sha256": "31ac967ea6f0615376003fbb0db90711d5442755c36bbb3e79211788e48be29c",
+          "counts": false,
+          "input": "CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O",
+          "n_on_bits": 31
+        },
+        {
+          "bits_sha256": "bb0166bfa58381250737186f18a7e204d5b98d6b46acbcd536230cca1910f9ea",
+          "counts": false,
+          "input": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+          "n_on_bits": 34
+        },
+        {
+          "bits_sha256": "31f9bfed855105c7a2ecc717e8352f2637da634351804724b84e62a8955c6ee9",
+          "counts": false,
+          "input": "c1ccc2[nH]ccc2c1",
+          "n_on_bits": 25
+        },
+        {
+          "bits_sha256": "5e670845bba0322040d6f8e37769325a67ae1ac4570ad512d1fac45125436df7",
+          "counts": false,
+          "input": "OC(=O)c1ccccc1O",
+          "n_on_bits": 22
+        },
+        {
+          "bits_sha256": "2c4d7e11ab8b29d716d3930923791a914f99b9a42e34367615c8e57e9cd51a3b",
+          "counts": false,
+          "input": "CC(=O)Nc1ccc(O)cc1",
+          "n_on_bits": 25
+        },
+        {
+          "bits_sha256": "21ea355661a22abff96b0725861679d19dbb3b00db88787056cfa478dcb6fbad",
+          "counts": false,
+          "input": "N[C@@H](Cc1ccccc1)C(=O)O",
+          "n_on_bits": 28
+        },
+        {
+          "bits_sha256": "069486b1cf5970b8bc62fa05bd8ee388f3f11f08d6f38b2764072716e135d00c",
+          "counts": false,
+          "input": "C[N+](C)(C)CCO",
+          "n_on_bits": 12
+        },
+        {
+          "bits_sha256": "150059616002e4a34e82f0e46b8bd7fab0cf9c1af65576560ba8a0be616a5d6e",
+          "counts": false,
+          "input": "[Na+].[O-]c1ccccc1",
+          "n_on_bits": 14
+        },
+        {
+          "bits_sha256": "a1ab9dee442a14ccbe5f6b0bd0fa77701a47e6ea666d2920a80b0475d239071d",
+          "counts": false,
+          "input": "CC[N+](C)(C)C.Cc1ccc(cc1)S(=O)(=O)[O-]",
+          "n_on_bits": 27
+        },
+        {
+          "bits_sha256": "a026c4408d061a07c69580c3b5dc542a7d506bcb11c9538944d8a01e7d3a0d1e",
+          "counts": false,
+          "input": "O=S(=O)(N)c1ccccc1",
+          "n_on_bits": 19
+        },
+        {
+          "bits_sha256": "af58720146e15d0490941179384212d033b16aa878d03b95ee573b60ce916102",
+          "counts": false,
+          "input": "c1ccc(cc1)-c1ccccc1",
+          "n_on_bits": 13
+        },
+        {
+          "bits_sha256": "31622effbfadef785fb5a17a60afa55695b9cb986905147f244a37146a54c791",
+          "counts": false,
+          "input": "C1CCCCC1",
+          "n_on_bits": 4
+        },
+        {
+          "bits_sha256": "a6cab1695b01a4c1f5aca5f611062c2fb4c5091e0a47800e3fb77899cce2f8c8",
+          "counts": false,
+          "input": "FC(F)(F)c1ccc(cc1)C(=O)O",
+          "n_on_bits": 24
+        },
+        {
+          "bits_sha256": "5bf32d36265f6ea95f20c719b29583351b5a1eafd01a6a426665f3cc40624a9c",
+          "counts": false,
+          "input": "[13CH3]C(=O)O",
+          "n_on_bits": 7
+        },
+        {
+          "bits_sha256": "2ddd0618ec5c4d4c7e63c1f69d63503e37233132d0f87724a40fcb760bfcb77c",
+          "counts": false,
+          "input": "C/C=C/C(=O)O",
+          "n_on_bits": 13
+        },
+        {
+          "bits_sha256": "f8a9fdfec734098e3d463663f9e0587b151b1f07bba48f8a1d503a8a26daa017",
+          "counts": false,
+          "input": "c1ccc2c(c1)cccc2",
+          "n_on_bits": 10
+        },
+        {
+          "bits_sha256": "e96dafbb455b8339607e3c1c92ea6e2804cfeb18e0b05a2fb0178888fbafda0c",
+          "counts": false,
+          "input": "O=C([O-])[O-].[Na+].[Na+]",
+          "n_on_bits": 7
+        }
+      ],
+      "spec_hash": "12f2660cf6692ad36362cc131a58141b78db845ddbfbb0ebc4d67fdeb259a92d"
+    },
+    "FCFP4-2048": {
+      "molecules": [
+        {
+          "bits_sha256": "6c594f79f2140d373c48852f56a0c97df4ba5186d25ca68c2ccdc8f1c196ae29",
+          "counts": false,
+          "input": "CCO",
+          "n_on_bits": 5
+        },
+        {
+          "bits_sha256": "eecc7d4f958e1fa0dec98a510e5d3328d804db162cf182b4e1a84ea9a4ccdb31",
+          "counts": false,
+          "input": "CC(=O)O",
+          "n_on_bits": 8
+        },
+        {
+          "bits_sha256": "69f3f3f087a2588c2a4314488fea62f9fcf35ea8d4950b25d2e74b8070e701ad",
+          "counts": false,
+          "input": "c1ccncc1",
+          "n_on_bits": 9
+        },
+        {
+          "bits_sha256": "70a4a11e3e0ef027d365f9d81418e221554a5d075c03d82791ba369b5d82f6e6",
+          "counts": false,
+          "input": "CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O",
+          "n_on_bits": 21
+        },
+        {
+          "bits_sha256": "fe83d4bff0be5a33c560961b1dc798278c09348c064773d321433a1926e324f3",
+          "counts": false,
+          "input": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+          "n_on_bits": 22
+        },
+        {
+          "bits_sha256": "11ae690c33dcad93117d151ebb2a835455645da6dc40d82da047d4d262058d7b",
+          "counts": false,
+          "input": "c1ccc2[nH]ccc2c1",
+          "n_on_bits": 15
+        },
+        {
+          "bits_sha256": "7ae2b4c7e48fe7f1b7b2771f0eaa79c52bbe668ca800c1bbb2c35a50671b2058",
+          "counts": false,
+          "input": "OC(=O)c1ccccc1O",
+          "n_on_bits": 18
+        },
+        {
+          "bits_sha256": "108291cf6a994d5039c8b89dd5e536bb4cf6388c315abc618276bba091fccd4f",
+          "counts": false,
+          "input": "CC(=O)Nc1ccc(O)cc1",
+          "n_on_bits": 19
+        },
+        {
+          "bits_sha256": "89ffbf31fb18e19141ab937d4db55df7bf9139343904c2e87a5ac9c5e1c8ddde",
+          "counts": false,
+          "input": "N[C@@H](Cc1ccccc1)C(=O)O",
+          "n_on_bits": 20
+        },
+        {
+          "bits_sha256": "4eac41da5d4d4fdc16731f6b29be6452ba5e472ce5053c4c1a93113e926d2256",
+          "counts": false,
+          "input": "C[N+](C)(C)CCO",
+          "n_on_bits": 11
+        },
+        {
+          "bits_sha256": "f96543cb04d719ca90f6911374f0915f80c289c0e2d777c32f5b03907ea60e67",
+          "counts": false,
+          "input": "[Na+].[O-]c1ccccc1",
+          "n_on_bits": 9
+        },
+        {
+          "bits_sha256": "c0fdd1ff0cb2024d801afb6065994ef8302f50ff3f2dd07ef1e28f684a410042",
+          "counts": false,
+          "input": "CC[N+](C)(C)C.Cc1ccc(cc1)S(=O)(=O)[O-]",
+          "n_on_bits": 22
+        },
+        {
+          "bits_sha256": "e04df5a35d15adc6660a34a37fcf1ffbc15dae2e1974081cb0790ee577ed84a6",
+          "counts": false,
+          "input": "O=S(=O)(N)c1ccccc1",
+          "n_on_bits": 13
+        },
+        {
+          "bits_sha256": "394c0cd53c8f7f3569980a960f1cccb4529526b2e4069cb4ac9b1cd7c86c4009",
+          "counts": false,
+          "input": "c1ccc(cc1)-c1ccccc1",
+          "n_on_bits": 6
+        },
+        {
+          "bits_sha256": "2664a88708a6d54b16ac575d3560433aa884707466c706b0f14ba10aff876c3f",
+          "counts": false,
+          "input": "C1CCCCC1",
+          "n_on_bits": 3
+        },
+        {
+          "bits_sha256": "95a19bf2561bf52bf1e966385b5e8df0c5c983cad32a3c727c0b717912d02c0e",
+          "counts": false,
+          "input": "FC(F)(F)c1ccc(cc1)C(=O)O",
+          "n_on_bits": 20
+        },
+        {
+          "bits_sha256": "eecc7d4f958e1fa0dec98a510e5d3328d804db162cf182b4e1a84ea9a4ccdb31",
+          "counts": false,
+          "input": "[13CH3]C(=O)O",
+          "n_on_bits": 8
+        },
+        {
+          "bits_sha256": "9a3eddd9b0886a5ed0240d9e64d4496e9707ecb638ff6311083593c37e77d65f",
+          "counts": false,
+          "input": "C/C=C/C(=O)O",
+          "n_on_bits": 13
+        },
+        {
+          "bits_sha256": "f9ec2fd7d54c74e8179356766c79ad8cf4330ac04b3ee28902804afe2b5fbb01",
+          "counts": false,
+          "input": "c1ccc2c(c1)cccc2",
+          "n_on_bits": 6
+        },
+        {
+          "bits_sha256": "f5d3c39253a7d88a53a924a71783b1fa79f3f06fc5109076d51fde931d3584e5",
+          "counts": false,
+          "input": "O=C([O-])[O-].[Na+].[Na+]",
+          "n_on_bits": 6
+        }
+      ],
+      "spec_hash": "bd959ee8f63b2b3326848a5f374c12edc5a2b88b86cbc2b96db08be321cccd3f"
+    },
+    "MACCS": {
+      "molecules": [
+        {
+          "bits_sha256": "26b4c50c97bc380eaa99a1e3d7bf97032c5803d8c32061bd79058fdf3c1753ba",
+          "counts": false,
+          "input": "CCO",
+          "n_on_bits": 9
+        },
+        {
+          "bits_sha256": "bd26777753f64f379b4c987d5eb40db397b91f7e3a806398bbf48bab53fda16f",
+          "counts": false,
+          "input": "CC(=O)O",
+          "n_on_bits": 7
+        },
+        {
+          "bits_sha256": "d62dd6bd1b9b25721ff4097dd4fb5658608c06f92b03089cee7e091bda511da1",
+          "counts": false,
+          "input": "c1ccncc1",
+          "n_on_bits": 8
+        },
+        {
+          "bits_sha256": "06328c9d7bc7dafe23e11e31b46b6b82ca651a976a7ecced6fdfc7a8a7aa955e",
+          "counts": false,
+          "input": "CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O",
+          "n_on_bits": 15
+        },
+        {
+          "bits_sha256": "122012af2545c1a704ceb5bcf4445b82adc1ccddf33e279d6fc52f788b0d956b",
+          "counts": false,
+          "input": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+          "n_on_bits": 46
+        },
+        {
+          "bits_sha256": "2c02a3bc4911457f48626caaf4f3ac5d6dc462d90ce57f38d33a4c08dcf4eb60",
+          "counts": false,
+          "input": "c1ccc2[nH]ccc2c1",
+          "n_on_bits": 14
+        },
+        {
+          "bits_sha256": "2101948eaec250e9779992d1c7eaf2c502d718f53f3e9cb490c80b555f5c85f2",
+          "counts": false,
+          "input": "OC(=O)c1ccccc1O",
+          "n_on_bits": 19
+        },
+        {
+          "bits_sha256": "ac83d580d8f1d8c7cc20d5ccfe691b72fb0919600c90dd2d0a5fc65f1c0fef52",
+          "counts": false,
+          "input": "CC(=O)Nc1ccc(O)cc1",
+          "n_on_bits": 23
+        },
+        {
+          "bits_sha256": "8c16a234da6342ac8d613d5dee64f374cf0ea4e6eceee664f9168e5acd93e08e",
+          "counts": false,
+          "input": "N[C@@H](Cc1ccccc1)C(=O)O",
+          "n_on_bits": 21
+        },
+        {
+          "bits_sha256": "55e980b4c3af5eff2ac17686512a86fa0eac4576750f3aabbb46c81528248ed2",
+          "counts": false,
+          "input": "C[N+](C)(C)CCO",
+          "n_on_bits": 31
+        },
+        {
+          "bits_sha256": "03cfc1cfe14e6da8da64e324f247bc3615a0ce5c35f00f9ba554e2874d7f8552",
+          "counts": false,
+          "input": "[Na+].[O-]c1ccccc1",
+          "n_on_bits": 13
+        },
+        {
+          "bits_sha256": "11fcbcb54a375d4badd46be8177ea24a65cdc64c534bbc15e43f42e277b3b248",
+          "counts": false,
+          "input": "CC[N+](C)(C)C.Cc1ccc(cc1)S(=O)(=O)[O-]",
+          "n_on_bits": 45
+        },
+        {
+          "bits_sha256": "7f5f73a8e120a983d6118842aeea29cc94c934b0be13e763ca8d7e95e51b6d2e",
+          "counts": false,
+          "input": "O=S(=O)(N)c1ccccc1",
+          "n_on_bits": 32
+        },
+        {
+          "bits_sha256": "a8348cb10bf4a500d25bbc6db500261986c90a074162f75440e8ec400a0ed284",
+          "counts": false,
+          "input": "c1ccc(cc1)-c1ccccc1",
+          "n_on_bits": 6
+        },
+        {
+          "bits_sha256": "4fe9e46caf93afd1728755781265d6972495752de18dc36b226bf661a8335cb7",
+          "counts": false,
+          "input": "C1CCCCC1",
+          "n_on_bits": 6
+        },
+        {
+          "bits_sha256": "6b7e40e1e623cd5b207b11ea0c1f91411fd51f024e1ec6f6bda5d42d7eb00a50",
+          "counts": false,
+          "input": "FC(F)(F)c1ccc(cc1)C(=O)O",
+          "n_on_bits": 14
+        },
+        {
+          "bits_sha256": "bd26777753f64f379b4c987d5eb40db397b91f7e3a806398bbf48bab53fda16f",
+          "counts": false,
+          "input": "[13CH3]C(=O)O",
+          "n_on_bits": 7
+        },
+        {
+          "bits_sha256": "bdc4f12f01d07dc73d31287b9936ba3b635039cd3cf24369df9a2bf0d1d75ae8",
+          "counts": false,
+          "input": "C/C=C/C(=O)O",
+          "n_on_bits": 8
+        },
+        {
+          "bits_sha256": "0ad8c25bf50219e55f67c6ce06a20c22e11ffbc826ed59198755a9c57336ea19",
+          "counts": false,
+          "input": "c1ccc2c(c1)cccc2",
+          "n_on_bits": 7
+        },
+        {
+          "bits_sha256": "ee4ece5b0bcfc4a191221574d1acdfb1baa89d52154d4d6446fc10030edec8e9",
+          "counts": false,
+          "input": "O=C([O-])[O-].[Na+].[Na+]",
+          "n_on_bits": 12
+        }
+      ],
+      "spec_hash": "6423c7e0b4beadc9d51996702db97d9a207f7fae5ccdead0c229c2e8cd6b5679"
+    },
+    "RDKit-2048": {
+      "molecules": [
+        {
+          "bits_sha256": "67c851d0075e15eb3331a6b3bd021195512605b2d6df1d41ad6d832dc1fd0000",
+          "counts": false,
+          "input": "CCO",
+          "n_on_bits": 6
+        },
+        {
+          "bits_sha256": "83b95f9da3a6178257fa633e23d8eeac21dcacd494a36477bf2f90ac158ffdba",
+          "counts": false,
+          "input": "CC(=O)O",
+          "n_on_bits": 14
+        },
+        {
+          "bits_sha256": "f28d7368f75cf11d543ff0ac974f59542efc4b35b8ba34b4a48116a0b48b9861",
+          "counts": false,
+          "input": "c1ccncc1",
+          "n_on_bits": 31
+        },
+        {
+          "bits_sha256": "ea0a4c670604ccbb569a2a9349a8128d6490087bae556419fb2ad727c8ca3725",
+          "counts": false,
+          "input": "CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O",
+          "n_on_bits": 228
+        },
+        {
+          "bits_sha256": "2441d3e4cc742c0a3cc299f590f34e9238e1a99dbaaa0f6ea0c31f0ca783f73c",
+          "counts": false,
+          "input": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+          "n_on_bits": 759
+        },
+        {
+          "bits_sha256": "e41db6a2a2a443811cfa2eeea8045e85e3a5d3cd57fe6fd0a88b075f6f6b74c8",
+          "counts": false,
+          "input": "c1ccc2[nH]ccc2c1",
+          "n_on_bits": 145
+        },
+        {
+          "bits_sha256": "9c68ae2442b935f650734da4dac16e409bae1dc51b5663ec684cb89c35b693f3",
+          "counts": false,
+          "input": "OC(=O)c1ccccc1O",
+          "n_on_bits": 199
+        },
+        {
+          "bits_sha256": "69a076fb3cedb758aa0179baa5264c4ee007ba01f375225ca622002304fb0ae7",
+          "counts": false,
+          "input": "CC(=O)Nc1ccc(O)cc1",
+          "n_on_bits": 168
+        },
+        {
+          "bits_sha256": "8616ab25bfaf38d3fae7f88efeabf1ea31d7d0cc5f2de851e258a6366045dd35",
+          "counts": false,
+          "input": "N[C@@H](Cc1ccccc1)C(=O)O",
+          "n_on_bits": 190
+        },
+        {
+          "bits_sha256": "4b02d6300c8713c9718a53fc2a3b8514da77217701c241519a9eaf158375e102",
+          "counts": false,
+          "input": "C[N+](C)(C)CCO",
+          "n_on_bits": 30
+        },
+        {
+          "bits_sha256": "88ce7e1f121faa8d869bd149644734f118d41fe69a934a74c567a98b48021d89",
+          "counts": false,
+          "input": "[Na+].[O-]c1ccccc1",
+          "n_on_bits": 38
+        },
+        {
+          "bits_sha256": "b735d4666904af81a91d42c6d4c41cbaf0088038314b05a2fc62fce7f4f67ba5",
+          "counts": false,
+          "input": "CC[N+](C)(C)C.Cc1ccc(cc1)S(=O)(=O)[O-]",
+          "n_on_bits": 207
+        },
+        {
+          "bits_sha256": "42b1bef05c6cb5ac72c3985c6907df341dd204c4d5423041f65a97cec9839077",
+          "counts": false,
+          "input": "O=S(=O)(N)c1ccccc1",
+          "n_on_bits": 137
+        },
+        {
+          "bits_sha256": "d5aa447c3b30064ca07ddb2b2d2c84ec8c620d0cd8a6f74c238f3ae20dea5198",
+          "counts": false,
+          "input": "c1ccc(cc1)-c1ccccc1",
+          "n_on_bits": 72
+        },
+        {
+          "bits_sha256": "62539683d220c17f7897423ea1b0089112d1cdebd455ce5b25aafbf8614a9a23",
+          "counts": false,
+          "input": "C1CCCCC1",
+          "n_on_bits": 12
+        },
+        {
+          "bits_sha256": "da2b764e835139b516a8a5509843893dc0def304c1144d25db0aaf27ef858038",
+          "counts": false,
+          "input": "FC(F)(F)c1ccc(cc1)C(=O)O",
+          "n_on_bits": 193
+        },
+        {
+          "bits_sha256": "83b95f9da3a6178257fa633e23d8eeac21dcacd494a36477bf2f90ac158ffdba",
+          "counts": false,
+          "input": "[13CH3]C(=O)O",
+          "n_on_bits": 14
+        },
+        {
+          "bits_sha256": "25d348d429f5f3b5f7cf57ba23af98707e43789faa3011ab2bad6dfb4698714c",
+          "counts": false,
+          "input": "C/C=C/C(=O)O",
+          "n_on_bits": 32
+        },
+        {
+          "bits_sha256": "47981b8230a4bef545436d7566001747406b98ebef314ce14cb5d154c7e46789",
+          "counts": false,
+          "input": "c1ccc2c(c1)cccc2",
+          "n_on_bits": 44
+        },
+        {
+          "bits_sha256": "f67a0b0da08307dbb4db98c32aada0cb71e5ee94aa187e9240a530c35f0d196f",
+          "counts": false,
+          "input": "O=C([O-])[O-].[Na+].[Na+]",
+          "n_on_bits": 10
+        }
+      ],
+      "spec_hash": "044590ea7836a6ef54e3914aa920347d1ff2542e8e250b3f990680ee7431232e"
+    }
+  },
+  "logd": {
+    "pH": [
+      7.4,
+      5.0
+    ],
+    "rows": [
+      {
+        "LogD_pH5": -0.0014,
+        "LogD_pH7.4": -0.0014,
+        "flag": "",
+        "input": "CCO"
+      },
+      {
+        "LogD_pH5": -0.528431,
+        "LogD_pH7.4": -2.809646,
+        "flag": "",
+        "input": "CC(=O)O"
+      },
+      {
+        "LogD_pH5": 0.669157,
+        "LogD_pH7.4": 1.078868,
+        "flag": "",
+        "input": "c1ccncc1"
+      },
+      {
+        "LogD_pH5": 2.453869,
+        "LogD_pH7.4": 0.172654,
+        "flag": "",
+        "input": "CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O"
+      },
+      {
+        "LogD_pH5": -1.029343,
+        "LogD_pH7.4": -1.0293,
+        "flag": "",
+        "input": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C"
+      },
+      {
+        "LogD_pH5": 2.1679,
+        "LogD_pH7.4": 2.1679,
+        "flag": "",
+        "input": "c1ccc2[nH]ccc2c1"
+      },
+      {
+        "LogD_pH5": 0.471065,
+        "LogD_pH7.4": -1.811236,
+        "flag": "",
+        "input": "OC(=O)c1ccccc1O"
+      },
+      {
+        "LogD_pH5": 1.205055,
+        "LogD_pH7.4": 1.348823,
+        "flag": "",
+        "input": "CC(=O)Nc1ccc(O)cc1"
+      },
+      {
+        "LogD_pH5": -4.778338,
+        "LogD_pH7.4": -4.661272,
+        "flag": "zwitterion_dominant",
+        "input": "N[C@@H](Cc1ccccc1)C(=O)O"
+      },
+      {
+        "LogD_pH5": null,
+        "LogD_pH7.4": null,
+        "flag": "permanent_charge",
+        "input": "C[N+](C)(C)CCO"
+      },
+      {
+        "LogD_pH5": -2.2358,
+        "LogD_pH7.4": -2.2358,
+        "flag": "mixture",
+        "input": "[Na+].[O-]c1ccccc1"
+      },
+      {
+        "LogD_pH5": null,
+        "LogD_pH7.4": null,
+        "flag": "permanent_charge;mixture",
+        "input": "CC[N+](C)(C)C.Cc1ccc(cc1)S(=O)(=O)[O-]"
+      },
+      {
+        "LogD_pH5": 0.334,
+        "LogD_pH7.4": 0.334,
+        "flag": "",
+        "input": "O=S(=O)(N)c1ccccc1"
+      },
+      {
+        "LogD_pH5": 3.3536,
+        "LogD_pH7.4": 3.3536,
+        "flag": "",
+        "input": "c1ccc(cc1)-c1ccccc1"
+      },
+      {
+        "LogD_pH5": 2.3406,
+        "LogD_pH7.4": 2.3406,
+        "flag": "",
+        "input": "C1CCCCC1"
+      },
+      {
+        "LogD_pH5": 1.784269,
+        "LogD_pH7.4": -0.496946,
+        "flag": "",
+        "input": "FC(F)(F)c1ccc(cc1)C(=O)O"
+      },
+      {
+        "LogD_pH5": -0.528431,
+        "LogD_pH7.4": -2.809646,
+        "flag": "",
+        "input": "[13CH3]C(=O)O"
+      },
+      {
+        "LogD_pH5": 0.027769,
+        "LogD_pH7.4": -2.253446,
+        "flag": "",
+        "input": "C/C=C/C(=O)O"
+      },
+      {
+        "LogD_pH5": 2.8398,
+        "LogD_pH7.4": 2.8398,
+        "flag": "",
+        "input": "c1ccc2c(c1)cccc2"
+      },
+      {
+        "LogD_pH5": -8.439,
+        "LogD_pH7.4": -8.439,
+        "flag": "mixture",
+        "input": "O=C([O-])[O-].[Na+].[Na+]"
+      }
+    ]
+  },
+  "molecules": [
+    "CCO",
+    "CC(=O)O",
+    "c1ccncc1",
+    "CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O",
+    "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+    "c1ccc2[nH]ccc2c1",
+    "OC(=O)c1ccccc1O",
+    "CC(=O)Nc1ccc(O)cc1",
+    "N[C@@H](Cc1ccccc1)C(=O)O",
+    "C[N+](C)(C)CCO",
+    "[Na+].[O-]c1ccccc1",
+    "CC[N+](C)(C)C.Cc1ccc(cc1)S(=O)(=O)[O-]",
+    "O=S(=O)(N)c1ccccc1",
+    "c1ccc(cc1)-c1ccccc1",
+    "C1CCCCC1",
+    "FC(F)(F)c1ccc(cc1)C(=O)O",
+    "[13CH3]C(=O)O",
+    "C/C=C/C(=O)O",
+    "c1ccc2c(c1)cccc2",
+    "O=C([O-])[O-].[Na+].[Na+]"
+  ],
+  "presets": {
+    "analog-v1": [
+      [
+        "sanitize",
+        {}
+      ],
+      [
+        "strip_salts",
+        {
+          "disconnect_organometallics": false,
+          "keep_salts": false,
+          "min_fragment_heavy_atoms": 6,
+          "neutralize": true,
+          "prefer_organic": true,
+          "remove_counterions": true,
+          "salt_list": []
+        }
+      ],
+      [
+        "filter_valid",
+        {}
+      ],
+      [
+        "dedupe",
+        {
+          "key": "canonical_smiles"
+        }
+      ],
+      [
+        "compute_fingerprint",
+        {
+          "count": false,
+          "family": "morgan",
+          "n_bits": 2048,
+          "preset": "ECFP4-2048",
+          "radius": 2,
+          "sparse": false,
+          "use_chirality": false,
+          "use_features": false
+        }
+      ],
+      [
+        "similarity_search",
+        {
+          "column": "Similarity",
+          "count": false,
+          "family": "morgan",
+          "n_bits": 2048,
+          "preset": "ECFP4-2048",
+          "query": "CCO",
+          "radius": 2,
+          "sparse": false,
+          "use_chirality": false,
+          "use_features": false
+        }
+      ],
+      [
+        "filter_similarity",
+        {
+          "count": false,
+          "family": "morgan",
+          "n_bits": 2048,
+          "preset": "ECFP4-2048",
+          "query": "CCO",
+          "radius": 2,
+          "sparse": false,
+          "threshold": 0.7,
+          "use_chirality": false,
+          "use_features": false
+        }
+      ],
+      [
+        "sort",
+        {
+          "ascending": false,
+          "columns": [
+            "Similarity"
+          ]
+        }
+      ]
+    ],
+    "clean-v1": [
+      [
+        "sanitize",
+        {}
+      ],
+      [
+        "strip_salts",
+        {
+          "disconnect_organometallics": false,
+          "keep_salts": false,
+          "min_fragment_heavy_atoms": 6,
+          "neutralize": true,
+          "prefer_organic": true,
+          "remove_counterions": true,
+          "salt_list": []
+        }
+      ],
+      [
+        "filter_valid",
+        {}
+      ],
+      [
+        "dedupe",
+        {
+          "key": "canonical_smiles"
+        }
+      ]
+    ],
+    "screen-v1": [
+      [
+        "sanitize",
+        {}
+      ],
+      [
+        "strip_salts",
+        {
+          "disconnect_organometallics": false,
+          "keep_salts": false,
+          "min_fragment_heavy_atoms": 6,
+          "neutralize": true,
+          "prefer_organic": true,
+          "remove_counterions": true,
+          "salt_list": []
+        }
+      ],
+      [
+        "filter_valid",
+        {}
+      ],
+      [
+        "dedupe",
+        {
+          "key": "canonical_smiles"
+        }
+      ],
+      [
+        "compute_mw",
+        {}
+      ],
+      [
+        "compute_logp",
+        {}
+      ],
+      [
+        "compute_tpsa",
+        {}
+      ],
+      [
+        "compute_hbd",
+        {}
+      ],
+      [
+        "compute_hba",
+        {}
+      ],
+      [
+        "compute_rotatablebonds",
+        {}
+      ],
+      [
+        "compute_qed",
+        {}
+      ],
+      [
+        "compute_fsp3",
+        {}
+      ],
+      [
+        "compute_ringcount",
+        {}
+      ],
+      [
+        "compute_sa_score",
+        {}
+      ],
+      [
+        "compute_logd",
+        {
+          "max_ionizable_sites": 4,
+          "pH": [
+            7.4
+          ],
+          "pka_source": "rules"
+        }
+      ],
+      [
+        "compute_cns_mpo",
+        {
+          "pH": 7.4
+        }
+      ],
+      [
+        "compute_bbb_score",
+        {}
+      ],
+      [
+        "compute_cns_profile",
+        {}
+      ],
+      [
+        "compute_chem_class",
+        {}
+      ],
+      [
+        "flag_structural_alerts",
+        {}
+      ],
+      [
+        "compute_compound_grade",
+        {}
+      ],
+      [
+        "assess_docking_readiness",
+        {
+          "embed": false,
+          "seed": 42
+        }
+      ]
+    ],
+    "triage-v1": [
+      [
+        "sanitize",
+        {}
+      ],
+      [
+        "strip_salts",
+        {
+          "disconnect_organometallics": false,
+          "keep_salts": false,
+          "min_fragment_heavy_atoms": 6,
+          "neutralize": true,
+          "prefer_organic": true,
+          "remove_counterions": true,
+          "salt_list": []
+        }
+      ],
+      [
+        "filter_valid",
+        {}
+      ],
+      [
+        "dedupe",
+        {
+          "key": "canonical_smiles"
+        }
+      ],
+      [
+        "compute_mw",
+        {}
+      ],
+      [
+        "compute_logp",
+        {}
+      ],
+      [
+        "compute_tpsa",
+        {}
+      ],
+      [
+        "compute_hbd",
+        {}
+      ],
+      [
+        "compute_hba",
+        {}
+      ],
+      [
+        "compute_rotatablebonds",
+        {}
+      ],
+      [
+        "compute_qed",
+        {}
+      ],
+      [
+        "compute_fsp3",
+        {}
+      ],
+      [
+        "compute_ringcount",
+        {}
+      ],
+      [
+        "compute_formula",
+        {}
+      ],
+      [
+        "compute_murckoscaffold",
+        {}
+      ],
+      [
+        "compute_logd",
+        {
+          "max_ionizable_sites": 4,
+          "pH": [
+            7.4
+          ],
+          "pka_source": "rules"
+        }
+      ],
+      [
+        "filter_lipinski",
+        {}
+      ],
+      [
+        "filter_veber",
+        {}
+      ],
+      [
+        "filter_pains",
+        {}
+      ]
+    ]
+  },
+  "rdkit_version": "2026.09.1",
+  "rgroup": {
+    "core_smarts": "c1ccccc1",
+    "n_failed": 0,
+    "n_output": 4,
+    "n_unmatched": 1,
+    "rows": [
+      {
+        "Core": "c1ccc([*:1])cc1",
+        "R1": "C[*:1]"
+      },
+      {
+        "Core": "c1ccc([*:1])cc1",
+        "R1": "Cl[*:1]"
+      },
+      {
+        "Core": "c1ccc([*:1])cc1",
+        "R1": "O[*:1]"
+      },
+      {
+        "Core": "c1ccc([*:1])cc1",
+        "R1": "N[*:1]"
+      }
+    ]
+  },
+  "salts": [
+    {
+      "expected_flag": "",
+      "expected_output": "Oc1ccccc1",
+      "flag": "",
+      "input": "[Na+].[O-]c1ccccc1",
+      "n_failed": 0,
+      "output": "Oc1ccccc1",
+      "removed": "[Na+]"
+    },
+    {
+      "expected_flag": "",
+      "expected_output": "CC[N+](C)(C)C",
+      "flag": "",
+      "input": "CC[N+](C)(C)C.Cc1ccc(cc1)S(=O)(=O)[O-]",
+      "n_failed": 0,
+      "output": "CC[N+](C)(C)C",
+      "removed": "Cc1ccc(S(=O)(=O)[O-])cc1"
+    },
+    {
+      "expected_flag": "",
+      "expected_output": "CCO",
+      "flag": "",
+      "input": "CCO.Cl",
+      "n_failed": 0,
+      "output": "CCO",
+      "removed": "Cl"
+    },
+    {
+      "expected_flag": "",
+      "expected_output": "CC(=O)O",
+      "flag": "",
+      "input": "CC(=O)[O-].[Na+]",
+      "n_failed": 0,
+      "output": "CC(=O)O",
+      "removed": "[Na+]"
+    },
+    {
+      "expected_flag": "",
+      "expected_output": "CN",
+      "flag": "",
+      "input": "[Cl-].C[NH3+]",
+      "n_failed": 0,
+      "output": "CN",
+      "removed": "[Cl-]"
+    },
+    {
+      "expected_flag": "mixture:2",
+      "expected_output": "NCCO",
+      "flag": "mixture:2",
+      "input": "CC(=O)O.NCCO",
+      "n_failed": 0,
+      "output": "NCCO",
+      "removed": "CC(=O)O"
+    },
+    {
+      "expected_flag": "mixture:2",
+      "expected_output": "c1ccccc1",
+      "flag": "mixture:2",
+      "input": "CCO.c1ccccc1",
+      "n_failed": 0,
+      "output": "c1ccccc1",
+      "removed": "CCO"
+    },
+    {
+      "expected_flag": "inorganic_only",
+      "expected_output": "[Mg+2].[Cl-].[Cl-]",
+      "flag": "inorganic_only",
+      "input": "[Mg+2].[Cl-].[Cl-]",
+      "n_failed": 1,
+      "output": "[Mg+2].[Cl-].[Cl-]",
+      "removed": ""
+    },
+    {
+      "expected_flag": "",
+      "expected_output": "O=S(=O)(O)c1ccccc1",
+      "flag": "",
+      "input": "O=S(=O)([O-])c1ccccc1.[K+]",
+      "n_failed": 0,
+      "output": "O=S(=O)(O)c1ccccc1",
+      "removed": "[K+]"
+    },
+    {
+      "expected_flag": "",
+      "expected_output": "CC(=O)O",
+      "flag": "",
+      "input": "CC(=O)[O-].[NH4+]",
+      "n_failed": 0,
+      "output": "CC(=O)O",
+      "removed": "[NH4+]"
+    },
+    {
+      "expected_flag": "",
+      "expected_output": "c1ccccc1",
+      "flag": "",
+      "input": "c1ccccc1.O",
+      "n_failed": 0,
+      "output": "c1ccccc1",
+      "removed": "O"
+    },
+    {
+      "expected_flag": "inorganic_only",
+      "expected_output": "[K+].[Cl-]",
+      "flag": "inorganic_only",
+      "input": "[K+].[Cl-]",
+      "n_failed": 1,
+      "output": "[K+].[Cl-]",
+      "removed": ""
+    }
+  ]
+}

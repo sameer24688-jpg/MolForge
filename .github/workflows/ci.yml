@@ -1,0 +1,73 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+env:
+  PYTHONHASHSEED: "0"
+
+jobs:
+  test:
+    name: ${{ matrix.os }} / py${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+        python: ["3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          enable-cache: true
+
+      - name: Install the locked dependency set
+        run: |
+          uv venv .venv --python ${{ matrix.python }}
+          uv sync --frozen --extra dev
+
+      - name: Ruff
+        run: uv run ruff check src tests scripts
+
+      - name: Headless workbench smoke
+        run: uv run python scripts/headless_smoke.py
+
+      - name: PR gate (unit, regression, integration, privacy)
+        run: uv run pytest -m "not slow and not perf and not gpu" -q
+
+      - name: Write diagnostics artifact
+        if: always()
+        run: uv run rdkitai diagnostics --out diagnostics-${{ matrix.os }}.zip
+        continue-on-error: true
+
+      - name: Upload diagnostics artefact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostics-${{ matrix.os }}-py${{ matrix.python }}
+          path: diagnostics-*.zip
+          if-no-files-found: ignore
+
+  golden:
+    name: golden chemistry baseline
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v3
+      - run: |
+          uv venv .venv --python 3.12
+          uv sync --frozen --extra dev
+      - name: Golden regression (fails on any undeliberate chemistry change)
+        run: uv run pytest tests/regression/test_golden.py -q

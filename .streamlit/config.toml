@@ -1,0 +1,14 @@
+[theme]
+# MolForge light library workspace (matches the reference design).
+base = "light"
+primaryColor = "#0D8A82"
+backgroundColor = "#f4f7fa"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#16304a"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

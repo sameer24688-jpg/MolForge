@@ -1,0 +1,98 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rdkitai"
+version = "1.0.0rc1"
+description = "Privacy-conscious RDKit desktop application with natural-language control"
+requires-python = ">=3.12"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "MolForge contributors" }]
+dependencies = [
+    # Pinned exactly (P8.8): the golden chemistry baseline is recorded against
+    # this RDKit build, so a patch bump must be a deliberate baseline update.
+    "rdkit==2026.9.1",
+    "streamlit>=1.40",
+    "plotly>=5.20",
+    "pandas>=2.0",
+    "PyYAML>=6.0",
+    "nbformat>=5.9",
+    "tomli-w>=1.0",
+    "openai>=1.0",
+    "keyring>=24.0",
+    "tqdm>=4.60",
+    "jsonschema>=4.20",
+    "pyarrow>=15.0",
+]
+
+[project.optional-dependencies]
+fpsim2 = ["fpsim2>=0.7"]
+gpu = ["cupy-cuda12x>=13"]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "pytest-timeout>=2.2",
+    "hypothesis>=6.100",
+    "ruff>=0.5",
+    "black>=24.0",
+    "psutil>=5.9",
+]
+
+[project.scripts]
+rdkitai = "rdkitai.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"rdkitai.engine.data" = ["filters/*.smarts", "presets/*.yaml"]
+"rdkitai" = ["app.py", "assets/*"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+pythonpath = ["src"]
+python_files = ["test_*.py", "*_test.py", "bench_*.py"]
+timeout = 120
+# `perf` (the 1k/10k/100k baseline recorder) and `slow` (500k clustering, soak)
+# are excluded by default: a bare `pytest` used to take ~50 minutes and rewrite
+# the committed tests/performance/baseline.json. CI and the nightly job pass an
+# explicit `-m` expression, which overrides this default.
+addopts = ["-v", "--tb=short", "-m", "not perf and not slow"]
+markers = ["slow", "perf", "gpu", "network"]
+
+[tool.coverage.run]
+source = ["src/rdkitai"]
+omit = ["*/tests/*", "*/app.py"]
+
+[tool.coverage.report]
+exclude_also = [
+    "def __repr__",
+    "if self.debug:",
+    "if settings.DEBUG",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if 0:",
+    "if __name__ == .__main__.:",
+    "class .*\\bProtocol\\):",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "SIM", "C4"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.black]
+line-length = 100
+target-version = ["py312"]

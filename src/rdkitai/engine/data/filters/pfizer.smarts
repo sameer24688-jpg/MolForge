@@ -1,0 +1,9 @@
+# Pfizer undesired-structure alerts — representative subset.
+[#6]=[#6][#6]=O
+[#6]=[#6][#7]
+[#6]=[#6][#16]
+S(=O)(=O)[Cl,Br,I]
+[#6](=O)[Cl,Br,I]
+N=C=O
+N=C=S
+[N+](=O)[O-]

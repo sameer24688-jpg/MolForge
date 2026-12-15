@@ -1,0 +1,15 @@
+# clean-v1 — standard clean-up for a freshly loaded library.
+name: clean-v1
+version: 1
+row_preserving: true
+inputs: {}
+steps:
+  - op: sanitize
+  - op: strip_salts
+    params:
+      remove_counterions: true
+      neutralize: true
+  - op: filter_valid
+  - op: dedupe
+    params:
+      key: canonical_smiles

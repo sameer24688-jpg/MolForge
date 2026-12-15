@@ -1,0 +1,35 @@
+# screen-v1 — clean, then build the full screening scorecard in one pass.
+#
+# Every step is row-preserving: a scorecard annotates a library, it never
+# silently drops from it. Use the filters (or filter_numeric_range on the new
+# columns) once you have seen the distribution.
+name: screen-v1
+version: 1
+row_preserving: true
+inputs: {}
+steps:
+  - preset: clean-v1
+  - op: compute_mw
+  - op: compute_logp
+  - op: compute_tpsa
+  - op: compute_hbd
+  - op: compute_hba
+  - op: compute_rotatablebonds
+  - op: compute_qed
+  - op: compute_fsp3
+  - op: compute_ringcount
+  - op: compute_sa_score
+  # logD comes before the CNS scores so they reuse the recorded LogD_pH7.4
+  # column instead of recomputing the same microstate sum.
+  - op: compute_logd
+    params:
+      pH: [7.4]
+  - op: compute_cns_mpo
+    params:
+      pH: 7.4
+  - op: compute_bbb_score
+  - op: compute_cns_profile
+  - op: compute_chem_class
+  - op: flag_structural_alerts
+  - op: compute_compound_grade
+  - op: assess_docking_readiness

@@ -1,0 +1,10 @@
+# ZINC clean filter — representative reactive-group subset.
+[#6](=O)[Cl,Br,I]
+S(=O)(=O)[Cl,Br,I]
+[#6](=O)[#8][#6](=O)
+[#6]=[#6][#6]=O
+N=C=O
+N=C=S
+[N+](=O)[O-]
+[N-]=[N+]=N
+[#8]-[#8]

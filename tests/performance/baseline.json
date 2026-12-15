@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-10T16:51:00.651145+00:00",
+  "rdkit_version": "2026.09.1",
+  "python_version": "3.12.10",
+  "platform": "win32",
+  "cpu_count": 12,
+  "seed": 0,
+  "query": "CCO",
+  "descriptor_count": 42,
+  "rows": {
+    "1000": {
+      "load_s": 0.125,
+      "descriptors_39_s_n_jobs_1": 9.455,
+      "ecfp4_s": 0.137,
+      "tanimoto_0.7_s": 0.249,
+      "peak_rss_mb": 238.8
+    },
+    "10000": {
+      "load_s": 0.798,
+      "descriptors_39_s_n_jobs_1": 87.622,
+      "ecfp4_s": 0.981,
+      "tanimoto_0.7_s": 2.061,
+      "peak_rss_mb": 335.9
+    },
+    "100000": {
+      "load_s": 7.267,
+      "descriptors_39_s_n_jobs_1": 1130.024,
+      "ecfp4_s": 12.647,
+      "tanimoto_0.7_s": 25.832,
+      "peak_rss_mb": 1235.7
+    }
+  }
+}
