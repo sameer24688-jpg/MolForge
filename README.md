@@ -1,20 +1,48 @@
 # MolForge
 
-A privacy-conscious application that runs RDKit operations from a
-natural-language prompt, with a Streamlit web workbench, for IP-protected
-medicinal chemistry work.
+[![CI](https://github.com/sameer24688-jpg/MolForge/actions/workflows/ci.yml/badge.svg)](https://github.com/sameer24688-jpg/MolForge/actions/workflows/ci.yml)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**The contract:** the LLM is a *planner*, never a data processor. It emits a
-JSON plan of registered operation names; RDKit executes them locally; only
-non-structural summaries (column names, row counts, aggregates) may reach a
-provider.
+<p align="center">
+  <img src="src/rdkitai/assets/molforge_logo.png" alt="MolForge — Cheminformatics, without the coding" width="420"/>
+</p>
 
-> **Status: research prototype.** The interface is a **Streamlit** workbench
-> (CPU-only; no CUDA packaging). Read [§12 Known gaps](ARCHITECTURE.md#12-known-gaps)
-> before relying on any feature.
+**Run reproducible RDKit workflows without writing boilerplate scripts — and without sending proprietary structures to the cloud.**
+
+**MolForge** is an open-source, local-first cheminformatics workbench and CLI built on **RDKit** and **Streamlit** for medicinal chemistry triage, library cleanup, descriptor calculation, screening scorecards, and structure exploration. Every calculation runs locally on your CPU. When the optional AI planner is used, the LLM acts strictly as a *planner*, never a data processor: it emits a JSON plan of registered operation names from schema-only summaries (column names, row counts, numeric aggregates), and RDKit executes those steps on your machine.
+
+**Free and open source (MIT).** Free to use, modify, and redistribute in academic and commercial research.
+
+> **Status: research prototype.** The workbench runs CPU-only with no GPU requirement.
+> Read [§12 Known gaps](ARCHITECTURE.md#12-known-gaps) before relying on any feature.
 >
-> **Not for clinical, diagnostic, or regulatory use.** Computed values are
-> hypotheses to confirm experimentally. See [CHEMISTRY_POLICY.md](CHEMISTRY_POLICY.md).
+> **Not for clinical, diagnostic, or regulatory use.** Computed values are hypotheses to confirm experimentally. See [CHEMISTRY_POLICY.md](CHEMISTRY_POLICY.md).
+
+---
+
+## Why MolForge?
+
+Routine medicinal chemistry analysis often means stitching together ad-hoc notebooks, one-off filter scripts, and manual exports — or risking IP leaks by pasting compound sets into cloud tools. MolForge puts the standard workflow in one local workbench:
+
+- **No-code workbench + full CLI** — toggle routine standardization, descriptors, logD, and alert filters on or off in the browser, or queue any of **95 registered, schema-validated operations** with typed parameter inputs.
+- **Privacy by code, not just policy** — under the default **Strict** tier, SMILES, InChI, molblocks, depictions, and fingerprints never leave the machine. An egress filter scans outbound AI payloads and fails closed on any structural match. API keys stay in the OS keyring, and the entire app works offline with no API key.
+- **Built for real library sizes** — libraries above 250,000 rows spill automatically to an out-of-core chunked Parquet store; ingest, filtering, sorting, and CSV/SDF export stream in bounded memory, while the UI stays responsive on a bounded preview.
+- **Every molecule accounted for** — every operation preserves the `n_input == n_output + n_failed` invariant, records failed rows with reasons (`*.failures.csv`), tracks column lineage when structures change, and rolls back atomically on failure or cancellation.
+- **One-click reproducibility** — export any session as a standalone Python script (`pipeline.py`, no `rdkitai` import required), a Jupyter notebook, a pytest file, or a complete result bundle (`results.sdf` with 2D coordinates, `results.csv`, `results_full.csv`, and an HTML contact sheet).
+- **Local screening scorecard & docking triage** — compute Ertl SA score, Wager CNS-MPO, Gupta BBB score, chemical class, PAINS/Brenk/industrial alerts, Delaney ESOL solubility class, and A–D compound grades locally from RDKit + published rules, or import AutoDock Vina / Glide / CSV docking scores for composite ranking.
+
+---
+
+## Quick Start for Users
+
+1. **Launch the workbench** — run `.\run_rdkitai.bat` (Windows), `rdkitai gui`, or unzip the portable Windows release and double-click `Run MolForge.bat`. Your browser opens at <http://localhost:8501>.
+2. **Load a compound library** — on **Setup & Run**, upload a `.csv`, `.smi`, `.txt`, `.sdf`, or ChemDraw `.cdxml` file (up to 200 MB), enter a local file path for multi-million-row libraries, or paste SMILES directly.
+3. **Choose calculations** — open **Options** in the left sidebar. Toggle routine steps (*Standardization*, *Physicochemical*, *Ionization / logD at pH*, *Alerts & filters*) or queue any of the 95 operations under **Advanced operations**.
+4. **Run and inspect** — click **Run calculations**. Browse 2D structures (*One row*, *Selected rows*, or paged *All rows*), inspect per-compound property cards, explore Plotly distributions and scatter plots, and review the **Table**, **Report**, and **Audit** tabs.
+5. **Export reproducible outputs** — download **CSV**, **SDF** (2D coordinates + computed properties), per-step **run reports** (CSV/JSON), or a standalone **`pipeline.py`** script from **Pipeline & Export** to replay the exact same chemistry anywhere.
+
+---
 
 ## What it does
 
