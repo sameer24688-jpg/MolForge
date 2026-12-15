@@ -44,6 +44,30 @@ Routine medicinal chemistry analysis often means stitching together ad-hoc noteb
 
 ---
 
+## Scale, Output Data Sizes & Hardware Advice
+
+MolForge supports up to **100,000,000 (100M) molecules** by default (`config.max_rows = 100_000_000`), with an explicit **Large libraries** toggle under **Options** to override that cap if needed. Libraries above **250,000 rows** switch automatically from an in-memory DataFrame to an append-only chunked Parquet store (`50,000` rows per chunk), while the workbench renders bounded previews (`50,000` rows for structures, `5,000` points for Plotly charts, `5,000` rows for the table) and streams the full dataset on export.
+
+### Measured baseline & capacity planning
+
+Peak RSS below 250k rows is measured by `tests/performance/baseline.json` (42 descriptors, Windows Python 3.12, RDKit 2026.09.1). Output sizes scale with molecule size and column count; typical drug-like molecules with the default 9 physicochemical descriptors (~12 columns total) produce roughly **90–150 bytes/row as CSV** and **1.1–2.5 KB/row as 2D SDF** (more when exporting the full 39+ descriptor set or 3D conformers).
+
+| Library size | Storage mode | Approx. output CSV size (default descriptors) | Approx. output 2D SDF size | Temp Parquet store (on disk) | Recommended RAM | Practical advice |
+|---|---|---|---|---|---|---|
+| **1,000 – 10,000** | In-memory | ~0.1 – 1.5 MB | ~1.5 – 25 MB | — | 4 GB (measured peak ~240–340 MB) | Browser upload or pasted SMILES works comfortably. |
+| **100,000** | In-memory | ~10 – 15 MB | ~120 – 250 MB | — | 8 GB (measured peak ~1.2 GB) | Comfortable on a standard laptop. |
+| **1,000,000 (1M)** | Out-of-core Parquet | ~100 – 150 MB | ~1.2 – 2.5 GB | ~0.15 – 0.5 GB | **8 – 16 GB** | Load via **local file path** (browser uploads cap at 200 MB); keep **2–4 GB** free temp disk space. |
+| **10,000,000 (10M)** | Out-of-core Parquet | ~1.0 – 1.5 GB | ~12 – 25 GB | ~1.5 – 5 GB | **16 – 32 GB** | Load via local file path or run headless CLI; export **CSV** unless downstream tools specifically require SDF; keep **15–40 GB** free SSD space. |
+| **100,000,000 (100M, default upper limit)** | Out-of-core Parquet | ~10 – 15 GB | ~120 – 250 GB | ~15 – 50 GB | **32 – 64+ GB** | Run via headless CLI or scripted chunks on fast NVMe storage with **100+ GB** free disk space (and **300+ GB** if writing SDF). Avoid materializing into RAM and avoid O(n²) ops. |
+
+**Important limits & tips for large runs:**
+- **Browser upload vs. local path:** Streamlit browser uploads are capped at **200 MB**. For anything larger (or above ~500k rows), paste the **local file path** in Setup & Run or use the headless CLI (`molforge-cli` / `python -m rdkitai.cli`).
+- **SDF vs. CSV at scale:** 2D SDF files are roughly **12–20× larger** than CSV and take much longer to write because RDKit generates 2D coordinates and connection tables per molecule. For multi-million-row libraries, export **CSV** (and optionally filter down to hits before exporting SDF).
+- **Disk space for temp files:** Out-of-core Parquet generations (plus optional undo spill cache, capped by `undo_cache_max_gb = 5.0` by default) and on-demand download files write to your system temp directory (`TEMP`/`TMP`). Ensure your temp drive has room for both the working store and the exported file.
+- **Operation-specific caps:** Butina clustering (`cluster_butina`) is O(n²) and capped at `cluster_max_rows = 5,000` by default. Similarity search above `250,000` rows benefits from installing the optional `[fpsim2]` extra (`pip install -e ".[fpsim2]"`). Oversized molecules above `max_molecule_atoms = 2,000` are logged as failures rather than risking a C++ stack overflow.
+
+---
+
 ## What it does
 
 | Area | Capability |
